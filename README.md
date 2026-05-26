@@ -100,6 +100,10 @@ rag-chatbot/
 ├── requirements.txt
 └── README.md
 ```
+# Scrrenshots 
+<img width="1920" height="1080" alt="Screenshot (38)" src="https://github.com/user-attachments/assets/d443bc33-2d79-45b3-8e18-a84d0273ffb9" />
+<img width="1920" height="1080" alt="Screenshot (39)" src="https://github.com/user-attachments/assets/caf482df-9670-4456-9dad-0973bb61f3f3" />
+
 
 ---
 
