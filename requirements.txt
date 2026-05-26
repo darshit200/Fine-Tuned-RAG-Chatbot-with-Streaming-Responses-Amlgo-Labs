@@ -1,0 +1,13 @@
+langchain
+langchain-community
+faiss-cpu
+sentence-transformers
+pypdf
+openai
+python-dotenv
+streamlit
+transformers
+accelerate
+torch
+huggingface-hub
+langchain-ollama
